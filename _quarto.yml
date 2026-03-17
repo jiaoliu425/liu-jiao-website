@@ -1,0 +1,27 @@
+project:
+  type: website
+
+# 关键配置：指定纯 HTML 文件为导航入口和首页
+website:
+  title: "刘娇的个人主页"
+  site-url: ./ # 相对路径，确保本地预览正常
+  navbar:
+    left:
+      - text: "首页"
+        href: index.html
+      - text: "详细信息"
+        href: about.html
+      - text: "研究方向"
+        href: research.html
+      - text: "未来规划"
+        href: future.html
+    right:
+      - text: "华中农业大学"
+        href: https://www.hzau.edu.cn/
+
+# HTML 输出配置（仅保留自定义 CSS）
+format:
+  html:
+    css: styles.css
+    toc: false
+    smooth-scroll: true
